@@ -1,5 +1,5 @@
 window.RADAR = {
- "scanned_at": "2026-11-29",
+ "scanned_at": "2026-11-30",
  "jobs": [
   {
    "source": "DRK Kliniken Berlin",
@@ -15,14 +15,6 @@ window.RADAR = {
    "url": "https://jobs.drk-kliniken-berlin.de/stellenangebote/Assistenzarzt-Weiterbildungsassistent-Gynaekologie-Geburtshilfe-12559-Koepenick--3184030",
    "type": "Assistenzarzt",
    "first_seen": "2026-07-22",
-   "is_new": false
-  },
-  {
-   "source": "Charité",
-   "title": "Medizinische Dokumentationsassistenz (d/w/m) Klinik für Neonatologie, Geburtsmedizin und Gynäkologie Einsatzort: Campus Charité Mitte",
-   "url": "https://karriere.charite.de/stellenangebote/detail/8619",
-   "type": "Assistenzarzt",
-   "first_seen": "2026-11-27",
    "is_new": false
   }
  ],
@@ -337,24 +329,24 @@ window.RADAR = {
  ],
  "source_health": {
   "aerzteblatt": {
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "count": 0
   },
   "praktischarzt": {
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "count": 14
   },
   "drk": {
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "count": 2
   },
   "vivantes": {
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "count": 2
   },
   "charite": {
-   "last_ok": "2026-11-29",
-   "count": 1
+   "last_ok": "2026-11-30",
+   "count": 0
   }
  },
  "wbb": {
