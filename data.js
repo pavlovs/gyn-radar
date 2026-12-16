@@ -334,7 +334,7 @@ window.RADAR = {
   },
   "praktischarzt": {
    "last_ok": "2026-12-16",
-   "count": 0
+   "count": 14
   },
   "drk": {
    "last_ok": "2026-12-16",
