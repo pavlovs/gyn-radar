@@ -1,5 +1,5 @@
 window.RADAR = {
- "scanned_at": "2026-12-16",
+ "scanned_at": "2026-12-17",
  "jobs": [
   {
    "source": "DRK Kliniken Berlin",
@@ -329,23 +329,23 @@ window.RADAR = {
  ],
  "source_health": {
   "aerzteblatt": {
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "count": 0
   },
   "praktischarzt": {
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "count": 14
   },
   "drk": {
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "count": 2
   },
   "vivantes": {
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "count": 2
   },
   "charite": {
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "count": 0
   }
  },
